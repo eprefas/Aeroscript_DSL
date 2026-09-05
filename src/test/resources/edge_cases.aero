@@ -1,0 +1,11 @@
+-> EdgeTest {
+    ascend by 100
+    turn by --45
+    move by 0
+    ascend by 0
+    descend by 0
+    move to point (0, 0)
+    move to point (--10.5, 15.7)
+    move by 50
+    return to base
+}

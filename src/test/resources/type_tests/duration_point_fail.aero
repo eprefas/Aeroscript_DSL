@@ -1,0 +1,4 @@
+// Duration with point (should fail)
+-> testDurationPoint {
+    ascend by 10 for point (1, 2) seconds
+}

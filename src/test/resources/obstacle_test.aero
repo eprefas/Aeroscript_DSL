@@ -1,0 +1,16 @@
+-> MissionControl {
+    on message [fly] -> Flight
+    on obstacle -> EmergencyLanding
+}
+
+Flight {
+    ascend by 10.0
+    move to point (50.0, 50.0)
+    move to point (210.0, 50.0)
+    on obstacle -> EmergencyLanding
+}
+
+EmergencyLanding {
+    descend to ground
+    return to base
+}

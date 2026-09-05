@@ -1,0 +1,7 @@
+-> BatteryTest {
+    ascend by 10
+    move to point (3, 4)
+    turn by 30
+    descend to ground
+    return to base
+}

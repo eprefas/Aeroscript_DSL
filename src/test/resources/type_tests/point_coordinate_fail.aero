@@ -1,0 +1,4 @@
+// Point with point coordinate (should fail)
+-> testPointNested {
+    move to point (5, point (1, 2))
+}

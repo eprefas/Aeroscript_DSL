@@ -1,0 +1,4 @@
+// Ascend by point (should fail)
+-> testAscendPoint {
+    ascend by point (5, 10)
+}

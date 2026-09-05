@@ -1,0 +1,4 @@
+// Add number and point (should fail)
+-> testAddNumPoint {
+    ascend by 5 + point (1, 2)
+}

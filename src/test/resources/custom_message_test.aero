@@ -1,0 +1,27 @@
+-> MissionControl {
+    on message [launch] -> TakeOffLand
+    on message [abort] -> EmergencyLanding
+    on message [scan] -> ScanArea 
+    on message [die] -> GoToHeaven
+}
+
+TakeOffLand {
+    ascend by 20
+    move to point (50, 50)
+} -> ScanArea
+
+ScanArea {
+    move to point (10, 5) at speed 10
+} -> EndMission
+
+EndMission {
+    return to base
+}
+
+EmergencyLanding {
+    descend to ground
+}
+
+GoToHeaven {
+    ascend by 100
+}
